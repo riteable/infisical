@@ -8,6 +8,9 @@
 dev:
 	docker compose -f compose.yml up --build
 
+up:
+	docker compose -f compose.yml up -d --build
+
 prod:
 	docker compose -f compose.yml up -d
 
