@@ -12,7 +12,7 @@ up:
 	docker compose -f compose.yml up -d --build
 
 prod:
-	docker compose -f compose.yml up -d
+	docker compose -f compose.yml up -d --build
 
 down:
 	docker compose down
