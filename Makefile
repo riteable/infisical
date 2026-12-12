@@ -14,6 +14,10 @@ up:
 prod:
 	docker compose -f compose.yml up -d --build
 
+deploy:
+	prod
+	docker compose -f compose.yml restart
+
 down:
 	docker compose down
 
